@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+  </head>
+  <body>
+    <header>
+      <nav class="navbar" role="navigation" aria-label="main navigation">
+        <div class="container">
+          <div class="navbar-brand">
+            <a class="navbar-item" href="#" aria-label="Bulma home">
+              <span class="tag is-primary is-medium has-text-white">B</span>
+              <strong class="ml-2 is-size-4">bulma</strong>
+            </a>
+          </div>
+          <div class="navbar-menu is-active">
+            <div class="navbar-end">
+              <a class="navbar-item" href="index.html">Home</a>
+              <a class="navbar-item" href="#">Fruit</a>
+              <a class="navbar-item" href="#">Services</a>
+              <a class="navbar-item" href="#">Contact Us</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section is-medium pl-5 pr-0" id="contact">
+        <div class="container is-fluid px-0">
+          <div class="columns is-vcentered">
+            <div class="column is-6">
+              <h1 class="title is-1">Contact Us</h1>
+              <form>
+                <div class="field mb-4">
+                  <label class="is-sr-only" for="name">Name</label>
+                  <div class="control">
+                    <input class="input is-static" id="name" name="name" type="text" placeholder="Name">
+                  </div>
+                  <hr class="has-background-black mt-0 mb-4">
+                </div>
+                <div class="field mb-4">
+                  <label class="is-sr-only" for="phone">Phone Number</label>
+                  <div class="control">
+                    <input class="input is-static" id="phone" name="phone" type="tel" placeholder="Phone Number">
+                  </div>
+                  <hr class="has-background-black mt-0 mb-4">
+                </div>
+                <div class="field mb-4">
+                  <label class="is-sr-only" for="email">Email</label>
+                  <div class="control">
+                    <input class="input is-static" id="email" name="email" type="email" placeholder="Email">
+                  </div>
+                  <hr class="has-background-black mt-0 mb-4">
+                </div>
+                <div class="field">
+                  <label class="is-sr-only" for="message">Message</label>
+                  <div class="control">
+                    <textarea class="textarea" id="message" name="message" rows="6" placeholder="Message"></textarea>
+                  </div>
+                </div>
+              </form>
+            </div>
+            <div class="column is-3 is-offset-3">
+              <figure class="image is-1by2">
+                <img src="orange-dish.png" alt="Fresh orange slices on a plate">
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
